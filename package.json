@@ -1,0 +1,8 @@
+{
+  "name": "pty-peek-attach-role-transition-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  }
+}
